@@ -1,0 +1,6 @@
+Nombres: Rebeca
+Apellidos: Sobrino
+Edad: 20años
+Estatura: 1.60
+Telefonos :961233432
+
